@@ -18,6 +18,6 @@ We do not use any third party analytics, ads, or tracking.
 The app does not require any special permissions.
 
 ### 5. Contact Us
-If you have questions, contact: your_email@gmail.com
+If you have questions, contact: mrali1561345email@gmail.com
 
 By using HydroHive, you agree to this Privacy Policy.
